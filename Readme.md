@@ -4,14 +4,17 @@
 <p align="center">
   <a href="https://ayushshaw-nitdgp.vercel.app"><img src="./assets/overview/portfolio.png" height="38" alt="Portfolio"></a>
   <a href="https://linkedin.com/in/ayush-shaw-231b86325"><img src="./assets/overview/linkedin.png" height="38" alt="LinkedIn"></a>
-  
+
+</p>
+
+<p align="center">
   <a href="https://leetcode.com/u/ayushaks9999/"><img src="./assets/overview/leetcode.png" height="38" alt="LeetCode"></a>
   <a href="https://codeforces.com/profile/ayushaks999"><img src="./assets/overview/codeforces.png" height="38" alt="Codeforces"></a>
   <a href="mailto:ayushaks099@gmail.com"><img src="./assets/overview/email.png" height="38" alt="Email"></a>
 </p>
-
 <p align="center">
   <strong>Software Development Engineer I</strong> &nbsp;·&nbsp; B.Tech CSE, NIT Durgapur &nbsp;·&nbsp; Class of 2027<br>
+ 
   I build event-driven backends, AI assistants and search tools for documents and scientific data.
 </p>
 
@@ -104,7 +107,10 @@
   </tr>
 </table>
 
-<h2>Get in touch</h2>
 
+
+
+
+<h2>Get in touch</h2>
 <p>Working on Kafka consumers or evaluating a retrieval pipeline? I’d love to compare notes.</p>
 <p><a href="mailto:ayushaks099@gmail.com"><strong>ayushaks099@gmail.com</strong></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/ayush-shaw-231b86325"><strong>LinkedIn ↗</strong></a> &nbsp;·&nbsp; <a href="https://ayushshaw-nitdgp.vercel.app"><strong>Portfolio ↗</strong></a></p>
