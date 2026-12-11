@@ -1,3 +1,5 @@
+<p align="center"><img src="./assets/profile-banner.png" width="100%" alt="Ayush Kumar Shaw — Software Engineer, SDE-1 opportunities, backend and AI/ML" /></p>
+
 <p align="center">
   <a href="https://ayushshaw-nitdgp.vercel.app"><img src="./assets/button-portfolio.svg" height="40" alt="Visit my portfolio" /></a>
   <a href="https://linkedin.com/in/ayush-shaw-231b86325"><img src="./assets/button-linkedin.svg" height="40" alt="Connect on LinkedIn" /></a>
@@ -6,7 +8,7 @@
 </p>
 <p align="center">
   <b>Engineering useful software. Building intelligent experiences.</b><br />
-  Computer Science @ NIT Durgapur · Class of 2027 · Open to internships &amp; collaborations
+  Computer Science @ NIT Durgapur · Class of 2027 · Open to SDE-1 roles, internships &amp; collaborations
 </p>
 <p align="center">
   <a href="#about-me">About</a> &nbsp; / &nbsp;
@@ -18,10 +20,11 @@
 
 <img src="./assets/focus.svg" width="100%" alt="Architect. Build. Evaluate. Ship." />
 
-About me
-I’m Ayush Kumar Shaw, a B.Tech Computer Science undergraduate at NIT Durgapur, building backend systems, full-stack AI products, and applied ML solutions.
+## About me
+I’m Ayush Kumar Shaw, a B.Tech Computer Science undergraduate at NIT Durgapur, building distributed backend systems, full-stack AI products, and applied ML solutions.
 I enjoy owning the complete engineering process: architecture → implementation → evaluation → deployment. My work brings together APIs, authentication, databases, retrieval, agent workflows, and interfaces that make complex systems useful.
 - Backend engineering: REST APIs, authentication, persistent storage, streaming, and modular services.
+- Distributed systems: Apache Kafka event streaming, Redis caching and rate limiting, NGINX reverse proxy and load balancing.
 - AI systems: Agentic RAG, multi-agent workflows, semantic search, reranking, and grounded answers.
 - Applied ML: Forecasting, classification, computer vision, and reproducible evaluation pipelines.
 - CS fundamentals: Data structures, algorithms, system design, and competitive programming.
@@ -29,8 +32,8 @@ I enjoy owning the complete engineering process: architecture → implementation
   <img src="./assets/highlights.svg" width="100%" alt="LeetCode Knight, max rating 1851+ and top 4%; Codeforces Specialist, 1400+; 1200+ problems solved; 10/10 grades in core subjects." />
 </p>
 
-Selected projects
-Full-stack AI, agentic systems, retrieval, and applied machine learning.
+## Selected projects
+Backend engineering, distributed systems, full-stack AI, agentic systems, retrieval, and applied machine learning.
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -166,8 +169,12 @@ Full-stack AI, agentic systems, retrieval, and applied machine learning.
 
 </details>
 
-Tech stack
-<img src="./assets/technology.svg" width="100%" alt="My technology stack: languages, backend systems, frontend, databases, AI/ML and cloud. Expand the full list below for all tools." />
+## Tech stack
+<p align="center">
+<img src="https://img.shields.io/badge/NGINX-03070d?style=for-the-badge&amp;logo=nginx&amp;logoColor=facc15" alt="NGINX" />
+<img src="https://img.shields.io/badge/Redis-2563eb?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis" />
+<img src="https://img.shields.io/badge/Apache_Kafka-facc15?style=for-the-badge&amp;logo=apachekafka&amp;logoColor=03070d" alt="Apache Kafka" />
+</p>
 
 <details>
 <summary><b>Full technology stack &amp; CS fundamentals</b></summary>
@@ -177,11 +184,11 @@ Tech stack
 <tbody>
 <tr><td><b>Languages</b></td><td>Python · C++ · JavaScript · SQL · Bash</td></tr>
 <tr><td><b>Frontend &amp; interfaces</b></td><td>React · Tailwind CSS · Streamlit · Electron</td></tr>
-<tr><td><b>Backend &amp; APIs</b></td><td>FastAPI · Flask · REST APIs · SQLAlchemy · JWT · OAuth 2.0 · Streaming · Socket.IO</td></tr>
+<tr><td><b>Backend &amp; APIs</b></td><td>FastAPI · Flask · REST APIs · SQLAlchemy · JWT · OAuth 2.0 · Streaming · Socket.IO · Apache Kafka</td></tr>
 <tr><td><b>Databases &amp; storage</b></td><td>PostgreSQL · SQLite · MongoDB · Redis · ChromaDB · Vector databases</td></tr>
 <tr><td><b>Agentic AI &amp; retrieval</b></td><td>LangChain · LangGraph · AutoGen · RAG · LLM orchestration · Semantic search · Reranking</td></tr>
 <tr><td><b>ML &amp; deep learning</b></td><td>TensorFlow · Scikit-learn · XGBoost · LightGBM · Transformers · Hugging Face · OpenCV</td></tr>
-<tr><td><b>Cloud &amp; development</b></td><td>Docker · Azure · GitHub Actions · Git · Linux · CI/CD</td></tr>
+<tr><td><b>Cloud &amp; development</b></td><td>Docker · Azure · GitHub Actions · Git · Linux · CI/CD · NGINX</td></tr>
 <tr><td><b>CS fundamentals</b></td><td>DSA · OOP · System design · DBMS · Computer networks · Computer organization &amp; architecture · Software engineering</td></tr>
 </tbody>
 </table>
@@ -195,7 +202,7 @@ Tech stack
 
 </details>
 
-Achievements & education
+## Achievements & education
 National Institute of Technology, Durgapur
 B.Tech in Computer Science and Engineering · 2023–2027
 LeetCode Knight · Codeforces Specialist · 1200+ problems solved
@@ -216,8 +223,8 @@ LeetCode profile →   ·   Codeforces profile →
 </tbody>
 </table>
 </details>
-Let’s connect
-I’m open to SDE, backend, AI/ML, and GenAI / RAG internships, as well as collaborations on useful engineering projects.
+## Let’s connect
+I’m open to SDE-1, backend, AI/ML, and GenAI / RAG internships, as well as collaborations on useful engineering projects.
 If you’re working on retrieval, agent workflows, backend architecture, or an intelligent product, I’d love to connect.
 <a href="mailto:ayushaks099@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Let’s build something useful. Contact Ayush about engineering opportunities." /></a>
 <p align="center">
