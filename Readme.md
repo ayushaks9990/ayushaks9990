@@ -1,124 +1,110 @@
 <p align="center">
   <a href="https://ayushshaw-nitdgp.vercel.app"><img src="./assets/overview/banner.png" width="100%" alt="Ayush Kumar Shaw — Software Development Engineer I (SDE-1) · Backend systems and AI/ML"></a>
 </p>
-
 <p align="center">
   <a href="https://ayushshaw-nitdgp.vercel.app"><img src="./assets/overview/portfolio.png" height="38" alt="Portfolio"></a>
   <a href="https://linkedin.com/in/ayush-shaw-231b86325"><img src="./assets/overview/linkedin.png" height="38" alt="LinkedIn"></a>
+  
   <a href="https://leetcode.com/u/ayushaks9999/"><img src="./assets/overview/leetcode.png" height="38" alt="LeetCode"></a>
   <a href="https://codeforces.com/profile/ayushaks999"><img src="./assets/overview/codeforces.png" height="38" alt="Codeforces"></a>
   <a href="mailto:ayushaks099@gmail.com"><img src="./assets/overview/email.png" height="38" alt="Email"></a>
 </p>
 
-I’m Ayush Kumar Shaw, a Software Development Engineer I studying Computer Science at NIT Durgapur (Class of 2027). I build event-driven backends and AI applications, with a focus on distributed systems and document retrieval.
+<p align="center">
+  <strong>Software Development Engineer I</strong> &nbsp;·&nbsp; B.Tech CSE, NIT Durgapur &nbsp;·&nbsp; Class of 2027<br>
+  I build event-driven backends, AI assistants and search tools for documents and scientific data.
+</p>
 
-Selected projects
+<h2>Selected projects</h2>
 
-Project
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ayushaks9990/LifeOSs"><img src="./assets/overview/Lifeos.png" width="100%" alt="LifeOS project preview"></a>
+      <h3><a href="https://github.com/ayushaks9990/LifeOSs">LifeOS ↗</a></h3>
+      <p>A voice and chat assistant for tasks, finances and reminders, connected to Gmail and Google Calendar.</p>
+      <p><code>FastAPI</code> <code>React</code> <code>Redis</code> <code>OAuth</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ayushaks9990/Voyageos"><img src="./assets/overview/Voyageos.png" width="100%" alt="VoyageOS AI project preview"></a>
+      <h3><a href="https://github.com/ayushaks9990/Voyageos">VoyageOS AI ↗</a></h3>
+      <p>Travel agents compare flights and hotels against one budget, then plan each day of the trip.</p>
+      <p><code>FastAPI</code> <code>Groq</code> <code>Amadeus</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ayushaks9990/RaG_Chatbot"><img src="./assets/overview/rag.png" width="100%" alt="Agentic RAG project preview"></a>
+      <h3><a href="https://github.com/ayushaks9990/RaG_Chatbot">Agentic RAG ↗</a></h3>
+      <p>Search several PDFs at once. The chatbot reranks relevant passages before streaming its answer.</p>
+      <p><code>LangChain</code> <code>Gemini</code> <code>ChromaDB</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ayushaks9990/ReporT"><img src="./assets/overview/Report.png" width="100%" alt="SignalForge AI project preview"></a>
+      <h3><a href="https://github.com/ayushaks9990/ReporT">SignalForge AI ↗</a></h3>
+      <p>Explore sales and marketing trends in live charts and generate a report from the same data.</p>
+      <p><code>FastAPI</code> <code>React</code> <code>PostgreSQL</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ayushaks9990/OceanForge_AI"><img src="./assets/overview/Argo.png" width="100%" alt="ARGO Explorer project preview"></a>
+      <h3><a href="https://github.com/ayushaks9990/OceanForge_AI">ARGO Explorer ↗</a></h3>
+      <p>Search Argo ocean measurements in plain language and visualize patterns in NetCDF data.</p>
+      <p><code>Python</code> <code>Streamlit</code> <code>XGBoost</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ayushaks9990/Malaria_Prediction"><img src="./assets/overview/Malaria.png" width="100%" alt="Malaria Detection project preview"></a>
+      <h3><a href="https://github.com/ayushaks9990/Malaria_Prediction">Malaria Detection ↗</a></h3>
+      <p>A computer vision pipeline for preparing images, training a convolutional network and testing its predictions.</p>
+      <p><code>Python</code> <code>OpenCV</code> <code>TensorFlow</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <h3>OrderFlow Lite · Distributed order processing</h3>
+      <p>Trace an order from the API to the dashboard. NGINX balances traffic across two FastAPI servers. Each server saves orders in PostgreSQL before publishing events to Kafka. Separate consumers process orders and track analytics.</p>
+      <p><code>NGINX</code> <code>FastAPI</code> <code>Kafka</code> <code>PostgreSQL</code> <code>Redis</code> <code>Docker</code></p>
+    </td>
+  </tr>
+</table>
 
-What I built
+<h2>Tech stack</h2>
 
-OrderFlow Lite
+<table>
+  <tr><th align="left">Area</th><th align="left">Tools and techniques</th></tr>
+  <tr><td><strong>Languages</strong></td><td>Python, C++, SQL, Bash</td></tr>
+  <tr><td><strong>Backend</strong></td><td>FastAPI, Flask, SQLAlchemy, REST APIs, JWT, OAuth 2.0</td></tr>
+  <tr><td><strong>Distributed systems</strong></td><td>Apache Kafka, event streaming, NGINX load balancing, Redis caching</td></tr>
+  <tr><td><strong>Databases</strong></td><td>PostgreSQL, MongoDB, SQLite, ChromaDB</td></tr>
+  <tr><td><strong>AI and retrieval</strong></td><td>LangChain, LangGraph, AutoGen, Hugging Face Transformers, semantic search, reranking</td></tr>
+  <tr><td><strong>Machine learning</strong></td><td>scikit-learn, TensorFlow, XGBoost, LightGBM, OpenCV</td></tr>
+  <tr><td><strong>Infrastructure</strong></td><td>Docker, Azure, GitHub Actions, Git, Linux</td></tr>
+</table>
 
-NGINX balances requests across two FastAPI servers. Kafka consumers process order events and write them to PostgreSQL.
+<h2>Competitive programming and academics</h2>
 
-NGINX FastAPI Kafka PostgreSQL
+<p><img src="./assets/overview/highlights.png" width="100%" alt="LeetCode Knight · 1851+ peak rating · Codeforces Specialist · 1400+ rating · 1200+ problems solved"></p>
 
-LifeOS ↗
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://leetcode.com/u/ayushaks9999/">LeetCode ↗</a></strong><br>
+      Knight · Top 4% globally
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://codeforces.com/profile/ayushaks999">Codeforces ↗</a></strong><br>
+      Specialist · 1,400+ rating
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <strong>NIT Durgapur</strong> · 10/10 in Data Structures and Algorithms, Object-Oriented Programming, Mathematics, AI/ML, Software Engineering and Embedded Systems.
+    </td>
+  </tr>
+</table>
 
-A voice and chat assistant that manages tasks, reminders and finances alongside Gmail and Google Calendar.
+<h2>Get in touch</h2>
 
-FastAPI React PostgreSQL Redis OAuth 2.0
-
-VoyageOS AI ↗
-
-A travel planner whose agents compare flights and hotels against a shared budget and build a daily itinerary.
-
-FastAPI React Groq Google Places Amadeus
-
-Agentic RAG ↗
-
-A multi-user chatbot that searches several PDFs, reranks relevant passages and streams an answer.
-
-Python LangChain Gemini ChromaDB Streamlit
-
-SignalForge AI ↗
-
-An analytics dashboard that turns sales and marketing data into live charts and executive reports.
-
-FastAPI React PostgreSQL Groq Docker
-
-ARGO Explorer ↗
-
-A tool for searching, visualizing and modeling ocean measurements from Argo NetCDF files.
-
-Python Streamlit ChromaDB XGBoost LightGBM
-
-Malaria Detection ↗
-
-An image classification pipeline covering preprocessing, CNN training and model evaluation.
-
-Python TensorFlow OpenCV
-
-Tech stack
-
-Area
-
-Tools and techniques
-
-Languages
-
-Python, C++, SQL, Bash
-
-Backend
-
-FastAPI, Flask, SQLAlchemy, REST APIs, JWT, OAuth 2.0
-
-Distributed systems
-
-Apache Kafka, event streaming, NGINX load balancing, Redis caching
-
-Databases
-
-PostgreSQL, MongoDB, SQLite, ChromaDB
-
-AI and retrieval
-
-LangChain, LangGraph, AutoGen, Hugging Face Transformers, semantic search, reranking
-
-Machine learning
-
-scikit-learn, TensorFlow, XGBoost, LightGBM, OpenCV
-
-Infrastructure
-
-Docker, Azure, GitHub Actions, Git, Linux
-
-Competitive programming and academics
-
-<img src="./assets/overview/highlights.png" width="100%" alt="LeetCode Knight, peak rating 1851+ · Codeforces Specialist, rating 1400+ · 1200+ problems solved">
-
-Area
-
-Highlights
-
-LeetCode ↗
-
-Knight · Top 4% globally
-
-Codeforces ↗
-
-Specialist · 1,400+ rating
-
-Problem solving
-
-1,200+ problems across graphs, trees, dynamic programming, greedy algorithms and binary search
-
-NIT Durgapur
-
-10/10 in DSA, OOP, Mathematics, AI/ML, Software Engineering and Embedded Systems
-
-Get in touch
-
-Working on Kafka consumers or evaluating a RAG pipeline? I’d love to compare notes.
-Email me · LinkedIn · Portfolio
+<p>Working on Kafka consumers or evaluating a retrieval pipeline? I’d love to compare notes.</p>
+<p><a href="mailto:ayushaks099@gmail.com"><strong>ayushaks099@gmail.com</strong></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/ayush-shaw-231b86325"><strong>LinkedIn ↗</strong></a> &nbsp;·&nbsp; <a href="https://ayushshaw-nitdgp.vercel.app"><strong>Portfolio ↗</strong></a></p>
